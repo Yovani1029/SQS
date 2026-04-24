@@ -1,0 +1,35 @@
+# ── Terraform ─────────────────────────────────────────────
+.terraform/
+.terraform.lock.hcl
+*.tfstate.backup
+crash.log
+*.tfstate
+override.tf
+override.tf.json
+
+# ── Python / Lambda ───────────────────────────────────────
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.zip
+
+# ── Node / React (frontend) ───────────────────────────────
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.production
+
+# ── IDEs ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
